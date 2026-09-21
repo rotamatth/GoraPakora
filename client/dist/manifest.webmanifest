@@ -1,0 +1,13 @@
+{
+  "name": "GoraPakora",
+  "short_name": "GoraPakora",
+  "description": "Spoken Majhi Punjabi tutor with tone and accent coaching",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

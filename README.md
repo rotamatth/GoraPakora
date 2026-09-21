@@ -56,6 +56,12 @@ Tone scores are normalised into semitones relative to each speaker's own median,
 which is what lets a male learner be scored against a female native speaker —
 the octave between them cancels and only the shape is judged.
 
+Until a phrase has a native recording there is nothing to score against, so the
+drill screen draws the canonical shape of the tone instead — a dashed target
+you can see before you speak. It is a teaching aid and never an answer key:
+scoring only ever runs against a real recording. `client/tests/pitch.test.mjs`
+asserts each schematic classifies as the tone it claims to be.
+
 ## Setup
 
 ```bash
@@ -108,10 +114,14 @@ poison the answer key. If it complains, adjust `--top-db` and retry.
 
 ### Calibrate your own voice
 
-Record ~30 of the phrases yourself and post one to `/api/calibrate`. Tone scores
-need your median pitch to normalise against; without it they fall back to each
-clip's own median, which works for shape but loses where the contour sits in
-your range.
+Open **Progress** and hold the calibrate button while you read a sentence aloud.
+Tone scores need your median pitch to normalise against; without it they fall
+back to each clip's own median, which works for shape but loses where the
+contour sits in your range.
+
+The measured median is mirrored to the browser, so the offline pitch track uses
+it too. For a steadier figure, record ~30 phrases in the studio under **My
+baseline** and `POST /api/record/calibrate-from-takes`.
 
 ## Going free
 

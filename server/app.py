@@ -120,11 +120,16 @@ def _phrase_json(p) -> dict:
 
 @app.get("/api/health")
 def health():
+    median = profile().median_f0()
     return {
         "ok": True,
         "phrases": len(bank()),
         "references": refs().summary(),
-        "calibrated": profile().calibrated,
+        "calibrated": median is not None,
+        # Handed to the client so its own pitch tracking normalises against the
+        # learner's range rather than each clip's own median. Lab mode runs
+        # offline, so it cannot ask for this at scoring time.
+        "median_f0": round(median, 1) if median is not None else None,
         "tutor_backend": os.getenv("TUTOR_BACKEND", "gemini"),
     }
 

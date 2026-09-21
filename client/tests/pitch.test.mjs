@@ -1,4 +1,4 @@
-import { contour, classify, dtwDistance, scoreAgainst, yin } from "../dist/js/pitch.js";
+import { contour, classify, dtwDistance, scoreAgainst, yin, targetContour } from "../dist/js/pitch.js";
 const SR=16000;
 function synth(shape, base=120, dur=0.5){
   const n=Math.floor(SR*dur), out=new Float32Array(n); let phase=0;
@@ -36,5 +36,18 @@ for(const base of [95,130,210]){
 }
 const m=contour(synth(SHAPES.FALL,110),SR).values, f=contour(synth(SHAPES.FALL,220),SR).values;
 check(`sex-invariance -> ${scoreAgainst(m,f)}/100`, scoreAgainst(m,f)>=90);
+
+// The schematic drawn as the target for a tone has to BE that tone. It is the
+// only guidance a learner gets before a native recording exists, so a shape
+// that the classifier reads as something else would teach the wrong mouth.
+for(const tone of ["level","low","high"]){
+  const got=classify(targetContour(tone)).tone;
+  check(`target shape ${tone} -> ${got}`, got===tone, `expected ${tone}`);
+}
+// And it has to survive being spoken: synthesise the schematic, track it back.
+for(const tone of ["low","high"]){
+  const got=classify(contour(synth(targetContour(tone),130),SR).values).tone;
+  check(`target shape ${tone} sung back -> ${got}`, got===tone, `expected ${tone}`);
+}
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail?1:0);

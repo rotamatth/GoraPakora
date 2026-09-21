@@ -25,11 +25,17 @@ models/
 # node
 node_modules/
 dist/
+# ...except client/dist, which is the PWA itself — hand-written, no build step.
+# The generic dist/ rule above was silently leaving the whole frontend untracked.
+!client/dist/
 .vite/
 
 # local state
 data/profile.db
 data/profile.db-journal
+
+# local tooling
+.claude/
 
 # macos
 .DS_Store

@@ -1,0 +1,437 @@
+/* Dark by default — this gets used in the evening, on a phone, one-handed.
+   Every touch target is at least 44px because most of the interaction is a
+   press-and-hold while you're concentrating on saying something hard.
+
+   Colour rule: every foreground/background pair below is at 4.5:1 or better in
+   both themes. The verdict after an attempt is the payoff of the whole loop, so
+   good/close/again get theme-specific values rather than one set of mid-tones
+   that only survives on black. */
+
+:root {
+  --bg: #14110f;
+  --surface: #1e1a17;
+  --surface-2: #272220;
+  --ink: #f2ede8;
+  --muted: #9c9188;
+  --accent: #e8944a;
+  --accent-dim: #8a5526;
+  /* Text sitting on an --accent fill. White fails on orange (2.4:1). */
+  --on-accent: #14110f;
+
+  --good: #6fbf73;
+  --close: #e0b341;
+  --again: #dd6b5c;
+
+  --tag-bg: #2b2622;
+  --tag-ink: #b3a89e;
+  --tone-low-bg: #3a2a1a;
+  --tone-low-ink: #f0a763;
+  --tone-high-bg: #3a3119;
+  --tone-high-ink: #e8c05e;
+
+  --radius: 14px;
+  --gutter: 16px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #faf7f3;
+    --surface: #ffffff;
+    --surface-2: #f0ebe4;
+    --ink: #1d1916;
+    --muted: #6b6259;
+    --accent: #9a500c;
+    --accent-dim: #e8c9a8;
+    --on-accent: #ffffff;
+
+    --good: #256b42;
+    --close: #7a5500;
+    --again: #b3311f;
+
+    --tag-bg: #efeae3;
+    --tag-ink: #5c534b;
+    --tone-low-bg: #fbeada;
+    --tone-low-ink: #7d4409;
+    --tone-high-bg: #f9efd3;
+    --tone-high-ink: #6e4c00;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 ui-sans-serif, -apple-system, system-ui, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: env(safe-area-inset-bottom);
+  overscroll-behavior-y: contain;
+}
+
+/* Keyboard users need to see where they are. Hold-to-speak is reachable by
+   Space/Enter, which is useless if you can't tell the button is focused. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* #app is focused programmatically when the drill changes, so a screen reader
+   lands on the new content. That is a context move, not a keyboard stop — a ring
+   around the whole page would just be noise. */
+main#app:focus,
+main#app:focus-visible { outline: none; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--surface-2);
+  padding: calc(env(safe-area-inset-top) + 12px) var(--gutter) 12px;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand h1 { font-size: 17px; margin: 0; letter-spacing: -0.01em; }
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 38px; height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(145deg, var(--accent), var(--accent-dim));
+  color: var(--on-accent);
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+nav { display: flex; gap: 6px; margin-top: 12px; }
+
+nav button {
+  flex: 1;
+  min-height: 44px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+nav button[aria-selected="true"] { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+
+main { padding: var(--gutter); max-width: 720px; margin: 0 auto; }
+
+.stack { display: flex; flex-direction: column; gap: 14px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.small { font-size: 13px; }
+.muted { color: var(--muted); }
+.warn { color: var(--close); }
+
+h3 { margin: 6px 0 0; font-size: 14px; color: var(--muted); font-weight: 600; }
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 22px 18px;
+  text-align: center;
+}
+
+.phrase {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  word-break: break-word;
+}
+.phrase.small { font-size: 18px; }
+
+.gloss { color: var(--muted); margin-top: 6px; font-size: 15px; }
+
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--surface-2);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 12px; }
+
+/* 12px floor: 11px tag text is the smallest thing on the screen and it carries
+   the tone label, which is the one thing the learner must not misread. */
+.tag {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--tag-bg);
+  color: var(--tag-ink);
+}
+.tag.tone-low  { background: var(--tone-low-bg);  color: var(--tone-low-ink); font-weight: 600; }
+.tag.tone-high { background: var(--tone-high-bg); color: var(--tone-high-ink); font-weight: 600; }
+.tag.unverified { background: var(--tone-high-bg); color: var(--tone-high-ink); }
+
+/* --- banners ---------------------------------------------------------------- */
+
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surface);
+  border-left: 3px solid var(--close);
+  border-radius: 10px;
+  padding: 11px 13px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.banner a { color: var(--accent); font-weight: 600; }
+.banner .banner-body { flex: 1; }
+
+canvas.pitch {
+  width: 100%;
+  height: 200px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  display: block;
+}
+
+.controls { display: flex; gap: 8px; align-items: stretch; }
+
+.btn {
+  flex: 1;
+  min-height: 48px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.2;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: transform .1s, background .15s;
+}
+.btn:active { transform: scale(.97); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.ghost { background: transparent; border: 1px solid var(--surface-2); color: var(--muted); }
+.btn.primary { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.btn.big { flex: 2; min-height: 64px; font-size: 17px; }
+
+.btn.recording {
+  background: var(--again);
+  color: var(--ink);
+  animation: pulse 1.1s ease-in-out infinite;
+}
+@keyframes pulse { 50% { opacity: .72; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  .btn.recording { outline: 2px solid var(--ink); outline-offset: -4px; }
+}
+
+.level { height: 4px; background: var(--surface-2); border-radius: 2px; overflow: hidden; }
+.level-fill { height: 100%; width: 0; background: var(--accent); transition: width .06s linear; }
+
+.progressbar { height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.progressbar-fill { height: 100%; background: var(--accent); transition: width .3s; }
+.progressbar-fill.weak { background: var(--again); }
+
+.feedback { background: var(--surface); border-radius: var(--radius); padding: 16px 18px; }
+
+.verdict { display: flex; align-items: baseline; gap: 10px; }
+.score { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+.verdict-word { font-size: 15px; font-weight: 600; }
+.verdict.good  .score, .verdict.good  .verdict-word { color: var(--good); }
+.verdict.close .score, .verdict.close .verdict-word { color: var(--close); }
+.verdict.again .score, .verdict.again .verdict-word { color: var(--again); }
+
+.note { margin: 8px 0 0; line-height: 1.5; }
+.detail { margin-top: 8px; font-variant-numeric: tabular-nums; }
+
+.notice {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  color: var(--muted);
+  text-align: center;
+}
+.notice.error { color: var(--again); }
+
+/* --- minimal pair ----------------------------------------------------------- */
+
+/* Two words differing only in tone, side by side. The sharpest drill the phrase
+   bank can produce, and the server picks one for every session. */
+.pair {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 14px 16px 16px;
+}
+.pair-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pair-head .caret { transition: transform .2s; }
+.pair-head[aria-expanded="false"] .caret { transform: rotate(-90deg); }
+
+.pair-body { display: flex; gap: 10px; margin-top: 14px; }
+.pair-side {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 12px 8px;
+}
+.pair-word { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; word-break: break-word; text-align: center; }
+.pair-gloss { font-size: 12px; color: var(--muted); text-align: center; }
+.pair-side canvas { width: 100%; height: 46px; display: block; }
+.pair-side .btn { width: 100%; flex: none; min-height: 40px; font-size: 13px; }
+
+/* --- session summary -------------------------------------------------------- */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+.stat {
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 12px 6px;
+}
+.stat-value { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stat-label { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+.attempt-list { display: flex; flex-direction: column; gap: 4px; }
+.attempt-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.attempt-row .attempt-score { font-variant-numeric: tabular-nums; font-weight: 600; }
+.attempt-row.good  .attempt-score { color: var(--good); }
+.attempt-row.close .attempt-score { color: var(--close); }
+.attempt-row.again .attempt-score { color: var(--again); }
+.attempt-row.skipped .attempt-score { color: var(--muted); font-weight: 400; }
+
+/* --- chat ------------------------------------------------------------------- */
+
+.scenarios { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  border: 1px solid var(--surface-2);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  min-height: 36px;
+}
+.chip[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+
+.chatlog { display: flex; flex-direction: column; gap: 10px; min-height: 180px; }
+
+.bubble {
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  max-width: 88%;
+  background: var(--surface);
+  /* Tutor errors can carry an unbroken token like GEMINI_API_KEY, which used to
+     run straight off the side of the bubble. */
+  overflow-wrap: anywhere;
+}
+.bubble.student { align-self: flex-end; background: var(--surface-2); }
+.bubble.tutor { align-self: flex-start; }
+.bubble.error { border-left: 3px solid var(--again); }
+.bubble .bubble-hint { margin-top: 6px; font-size: 13px; color: var(--muted); }
+
+.grammar {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--surface-2);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.mastery { display: flex; flex-direction: column; gap: 6px; }
+
+@media (min-width: 640px) {
+  nav { max-width: 320px; }
+  header { display: flex; align-items: center; justify-content: space-between; }
+  nav { margin-top: 0; }
+}
+
+/* --- recording studio ------------------------------------------------------ */
+
+/* She reads Gurmukhi; it needs to be large enough to read at arm's length while
+   holding the phone to record. The learner never sees this screen. */
+.gurmukhi {
+  font-size: 40px;
+  line-height: 1.5;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.record-card { padding: 28px 18px; }
+
+.takes { display: flex; gap: 8px; justify-content: center; margin: 18px 0 8px; }
+
+.dot {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  border: 1.5px solid transparent;
+}
+.dot.filled { background: var(--good); }
+.dot.current { border-color: var(--accent); }
+
+.feedback.bad { border-left: 3px solid var(--again); }
+
+nav a.chip { text-decoration: none; display: inline-flex; align-items: center; }
+/* The studio marks its active section with .active rather than aria-selected. */
+.chip.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+nav button.active { background: var(--accent); color: var(--on-accent); font-weight: 600; }

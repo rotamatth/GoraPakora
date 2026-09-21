@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Per-scheme so the iOS status bar matches the page instead of staying dark
+     over a cream background. The manifest can only carry one value. -->
+<meta name="theme-color" content="#14110f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf7f3" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GoraPakora">
+<title>GoraPakora</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="logo" aria-hidden="true">ਗੋ</span>
+      <div>
+        <h1>GoraPakora</h1>
+        <div id="status" class="small muted" role="status" aria-live="polite">loading…</div>
+      </div>
+    </div>
+    <nav role="tablist" aria-label="Mode">
+      <button data-mode="lab" role="tab" aria-selected="true">Lab</button>
+      <button data-mode="chat" role="tab" aria-selected="false">Chat</button>
+      <button data-mode="progress" role="tab" aria-selected="false">Progress</button>
+    </nav>
+  </header>
+
+  <main id="app" role="tabpanel" tabindex="-1">
+    <div class="notice">Starting…</div>
+  </main>
+
+  <!-- Score and error announcements. Kept outside #app because #app is wiped
+       on every render, and a live region has to persist to be announced. -->
+  <div id="announce" class="visually-hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () =>
+        navigator.serviceWorker.register("/sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>
