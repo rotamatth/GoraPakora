@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.local
+
+# audio — native recordings are large and not ours to redistribute
+audio/raw/
+audio/clips/
+audio/learner/
+*.wav
+*.m4a
+!docs/samples/*.wav
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# models (downloaded on first run)
+models/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# local state
+data/profile.db
+data/profile.db-journal
+
+# macos
+.DS_Store

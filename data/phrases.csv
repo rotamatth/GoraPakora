@@ -1,0 +1,308 @@
+id,section,gurmukhi,gp,english,tests,notes
+T001,TONE,ਕੋੜਾ,koṛaa,whip,level tone,"triplet A - baseline, no tone"
+T002,TONE,ਘੋੜਾ,kòṛaa,horse,low tone,"triplet A - NO g sound, pitch dips"
+T003,TONE,ਕੋਹੜਾ,kóṛaa,leprosy,high tone,"triplet A - pitch falls"
+T004,TONE,ਕਰ,kar,do,level tone,pair B baseline
+T005,TONE,ਘਰ,kàr,house,low tone,"pair B - most common low-tone word in the language"
+T006,TONE,ਜਾ,jaa,go,level tone,low-tone contrast for T007
+T007,TONE,ਝਾੜੂ,càaṛuu,broom,low tone,"jh devoices to c - NOT a j sound"
+T008,TONE,ਦਾਲ,daal,lentils,level tone,voiced d for contrast with T009
+T009,TONE,ਧਾਗਾ,tàagaa,thread,low tone,true pair with T065
+T010,TONE,ਤਾਰ,taar,wire,level tone,TRUE MINIMAL PAIR with T011
+T011,TONE,ਧਾਰ,tàar,stream,low tone,TRUE MINIMAL PAIR with T010
+T012,TONE,ਬਾਰ,baar,door,level tone,voiced b for contrast with T013
+T013,TONE,ਭਾਰ,pàar,weight,low tone,true pair is T061 not T012
+T014,TONE,ਭਾਈ,pàaii,brother,low tone,kinship
+T015,TONE,ਭੈਣ,pàiṇ,sister,low tone,kinship
+T016,TONE,ਭਰਾ,pràa,brother,low tone,kinship
+T017,TONE,ਧੀ,tìi,daughter,low tone,kinship
+T018,TONE,ਘਿਓ,kìo,ghee,low tone,food
+T019,TONE,ਗਾਂ,gaã,cow,level tone,contrast with T018
+T020,TONE,ਭੁੱਖ,pùkkh,hunger,low tone + geminate,
+T021,TONE,ਭੁੱਲ,pùll,forget,low tone + geminate,
+T022,TONE,ਧੁੱਪ,tùpp,sunshine,low tone + geminate,
+T023,TONE,ਝੂਠ,cùuṭh,lie,low tone,
+T024,TONE,ਢਿੱਡ,ṭìḍḍ,stomach,low tone + retroflex,hard combo
+T025,TONE,ਘੱਟ,kàṭṭ,less,low tone,
+T026,TONE,ਸਾਹ,sáa,breath,high tone,
+T027,TONE,ਰਾਹ,ráa,path,high tone,
+T028,TONE,ਲਾਹ,láa,take off,high tone,
+T029,TONE,ਚਾਹ,cáa,tea,high tone,you will say this daily
+T030,TONE,ਮੀਂਹ,mĩ́i,rain,high tone + nasal,
+T031,TONE,ਵਿਆਹ,viáa,wedding,high tone,
+T032,TONE,ਪੜ੍ਹ,páṛ,read,high tone + retroflex flap,
+T033,TONE,ਪੜ੍ਹਨਾ,páṛnaa,to read,high tone,
+T034,TONE,ਕੜ੍ਹੀ,káṛii,kadhi,high tone,food
+T035,TONE,ਦੁੱਧ,dúdd,milk,high tone + geminate,
+T036,TONE,ਬੁੱਢਾ,búṭṭaa,old man,high tone + retroflex,
+T037,TONE,ਲੱਭਣਾ,lápṇaa,to find,high tone,
+T038,TONE,ਗਧਾ,gadáa,donkey,high tone,
+T039,TONE,ਸਿੱਧਾ,siddáa,straight,high tone,also used for directions
+T040,TONE,ਅੱਧਾ,addáa,half,high tone,
+T041,TONE,ਮੱਝ,májj,buffalo,high tone,
+T042,TONE,ਕੱਲ੍ਹ,kál,yesterday/tomorrow,high tone,same word for both
+T043,TONE,ਅੱਜ,ajj,today,level tone,contrast with T042
+T044,TONE,ਮੂੰਹ,mṹu,mouth,high tone + nasal,
+T045,TONE,ਬਾਂਹ,báã,arm,high tone + nasal,
+T046,TONE,ਪਹਾੜ,paáaṛ,mountain,high tone,
+T047,TONE,ਦੁਪਹਿਰ,dupáir,afternoon,high tone,
+T048,TONE,ਸਹੁਰਾ,sáuraa,father-in-law,high tone,
+T049,TONE,ਬਹੁਤ,bóut,very,high tone,extremely high frequency
+T050,TONE,ਸ਼ਹਿਰ,šáir,city,high tone,
+T051,TONE,ਖੜ੍ਹਾ,kháṛaa,standing,high tone + real aspiration,kh IS aspirated here
+T052,TONE,ਚੜ੍ਹ,cáṛ,climb,high tone,
+T053,TONE,ਨਹੀਂ,naíĩ,no,high tone + nasal,most frequent word you will need
+T054,TONE,ਪਕੌੜਾ,pakauṛaa,pakora,level tone,app namesake - no tone
+T055,TONE,ਗੋਰਾ,goraa,white person,level tone,app namesake - no tone
+T056,TONE,ਰਹਿੰਦਾ,raíndaa,lives/stays,high tone,
+T057,TONE,ਕਹਿਣਾ,kaíṇaa,to say,high tone,
+T058,TONE,ਵਧੀਆ,vatìiaa,excellent,low tone,verify tone with speaker
+T059,TONE,ਸਭ,sáp,all,high tone,verify tone with speaker
+T060,TONE,ਮਹਿੰਗਾ,maíĩgaa,expensive,high tone + nasal,
+T061,TONE,ਪਾਰ,paar,across,level tone,TRUE MINIMAL PAIR with T013 pàar
+T062,TONE,ਭੱਤਾ,pàttaa,allowance,low tone + geminate,TRUE MINIMAL PAIR with C027 pattaa
+T063,TONE,ਪਾਈ,paaii,quarter,level tone,TRUE MINIMAL PAIR with T014 pàaii
+T064,TONE,ਤੀਹ,tíi,thirty,high tone,TRUE MINIMAL PAIR with T017 tìi
+T065,TONE,ਤਾਗਾ,taagaa,thread,level tone,TRUE MINIMAL PAIR with T009 tàagaa
+T066,TONE,ਚਾਰ,caar,four,level tone,TRUE MINIMAL PAIR with T067
+T067,TONE,ਚਾਹਰ,cáar,fence/enclosure,high tone,TRUE MINIMAL PAIR with T066 - verify word with speaker
+C001,CONSONANT,ਤੂੰ,tũu,you (informal),dental t,tongue on TEETH not ridge
+C002,CONSONANT,ਟੂਣਾ,ṭuuṇaa,spell/charm,retroflex t,tongue curled BACK
+C003,CONSONANT,ਦਾਲ,daal,lentils,dental d,
+C004,CONSONANT,ਡਾਲੀ,ḍaalii,branch,retroflex d,
+C005,CONSONANT,ਰੋਟੀ,roṭii,bread,retroflex t,essential word
+C006,CONSONANT,ਮੋਟਾ,moṭaa,fat,retroflex t,
+C007,CONSONANT,ਕੁੜੀ,kuṛii,girl,retroflex flap,
+C008,CONSONANT,ਮੁੰਡਾ,muṇḍaa,boy,retroflex n + d,
+C009,CONSONANT,ਪਾਣੀ,paaṇii,water,retroflex n,
+C010,CONSONANT,ਪਾਨ,paan,betel leaf,dental n,contrast with C009
+C011,CONSONANT,ਸੜਕ,saṛak,road,retroflex flap,
+C012,CONSONANT,ਤਿੰਨ,tinn,three,dental + geminate,
+C013,CONSONANT,ਥਾਂ,thaã,place,aspirated dental,
+C014,CONSONANT,ਕਾਲਾ,kaalaa,black,unaspirated k,DO NOT puff - English habit
+C015,CONSONANT,ਖਾਲੀ,khaalii,empty,aspirated k,now DO puff
+C016,CONSONANT,ਕਰ,kar,do,unaspirated k,most common aspiration error
+C017,CONSONANT,ਖਰਾਬ,kharaab,bad,aspirated k,
+C018,CONSONANT,ਪਲ,pal,moment,unaspirated p,
+C019,CONSONANT,ਫਲ,phal,fruit,aspirated p,
+C020,CONSONANT,ਚਾਰ,caar,four,unaspirated ch,
+C021,CONSONANT,ਛੇ,chhe,six,aspirated ch,
+C022,CONSONANT,ਤਾਰ,taar,wire,unaspirated dental,
+C023,CONSONANT,ਥਾਲੀ,thaalii,plate,aspirated dental,
+C024,CONSONANT,ਪਕਾ,pakaa,cook,short consonant,
+C025,CONSONANT,ਪੱਕਾ,pakkaa,firm/ripe,geminate,hold the k noticeably longer
+C026,CONSONANT,ਪਤਾ,pataa,address/knowing,short,
+C027,CONSONANT,ਪੱਤਾ,pattaa,leaf,geminate,
+C028,CONSONANT,ਦਸ,das,ten,short,
+C029,CONSONANT,ਦੱਸ,dass,tell,geminate,
+C030,CONSONANT,ਬੱਚਾ,baccaa,child,geminate,
+C031,CONSONANT,ਸੱਚ,sacc,truth,geminate,
+C032,CONSONANT,ਕੰਨ,kann,ear,nasal + geminate,
+C033,CONSONANT,ਗੱਲ,gall,matter/talk,geminate,
+C034,CONSONANT,ਵਿੱਚ,vicc,in,geminate,
+C035,CONSONANT,ਚੰਗਾ,cangaa,good,nasal,
+C036,CONSONANT,ਹਾਂ,haã,yes,nasalised vowel,
+C037,CONSONANT,ਮੈਂ,maĩ,I,nasalised vowel,
+C038,CONSONANT,ਅਸੀਂ,asĩi,we,nasalised vowel,
+C039,CONSONANT,ਤੁਸੀਂ,tusĩi,you (formal),nasalised vowel,
+C040,CONSONANT,ਕਿੱਥੇ,kitthe,where,geminate + aspirate,
+G001,GRAMMAR,ਮੈਂ ਠੀਕ ਹਾਂ।,maĩ ṭhiik haã.,I am fine.,to be - 1sg,
+G002,GRAMMAR,ਤੂੰ ਕਿੱਥੇ ਹੈਂ?,tũu kitthe haĩ?,Where are you?,to be - 2sg informal,
+G003,GRAMMAR,ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?,tusĩi kitthe ho?,Where are you?,to be - 2pl formal,
+G004,GRAMMAR,ਉਹ ਘਰ ਹੈ।,o kàr hai.,He/she is home.,to be - 3sg,
+G005,GRAMMAR,ਉਹ ਸਾਰੇ ਇੱਥੇ ਹਨ।,o saare itthe han.,They are all here.,to be - 3pl,
+G006,GRAMMAR,ਅਸੀਂ ਤਿਆਰ ਹਾਂ।,asĩi tiaar haã.,We are ready.,to be - 1pl,
+G007,GRAMMAR,ਇਹ ਮੇਰਾ ਘਰ ਹੈ।,ih meraa kàr hai.,This is my house.,to be + possessive,
+G008,GRAMMAR,ਮੈਂ ਗੋਰਾ ਹਾਂ।,maĩ goraa haã.,I am a white guy.,to be,say it before someone else does
+G009,GRAMMAR,ਤੁਸੀਂ ਕੌਣ ਹੋ?,tusĩi kauṇ ho?,Who are you?,to be + question,
+G010,GRAMMAR,ਇਹ ਕੀ ਹੈ?,ih kii hai?,What is this?,to be + question,
+G011,GRAMMAR,ਮੈਂ ਪੰਜਾਬੀ ਸਿੱਖ ਰਿਹਾ ਹਾਂ।,maĩ panjaabii sikkh riáa haã.,I am learning Punjabi.,to be + progressive,
+G012,GRAMMAR,ਸਭ ਠੀਕ ਹੈ।,sáp ṭhiik hai.,Everything is fine.,to be,
+G013,GRAMMAR,ਮੁੰਡਾ ਚੰਗਾ ਹੈ।,muṇḍaa cangaa hai.,The boy is good.,masculine agreement,
+G014,GRAMMAR,ਕੁੜੀ ਚੰਗੀ ਹੈ।,kuṛii cangii hai.,The girl is good.,feminine agreement,
+G015,GRAMMAR,ਮੇਰਾ ਭਰਾ,meraa pràa,my brother,masc possessive,
+G016,GRAMMAR,ਮੇਰੀ ਭੈਣ,merii pàiṇ,my sister,fem possessive,
+G017,GRAMMAR,ਵੱਡਾ ਘਰ,vaḍḍaa kàr,big house,masc adjective,
+G018,GRAMMAR,ਵੱਡੀ ਰੋਟੀ,vaḍḍii roṭii,big roti,fem adjective,
+G019,GRAMMAR,ਕਾਲਾ ਕੁੱਤਾ,kaalaa kuttaa,black dog,masc,
+G020,GRAMMAR,ਕਾਲੀ ਬਿੱਲੀ,kaalii billii,black cat,fem,
+G021,GRAMMAR,ਮੈਂ ਗਿਆ।,maĩ giaa.,I went. (male speaker),verb agrees with speaker gender,
+G022,GRAMMAR,ਮੈਂ ਗਈ।,maĩ gaii.,I went. (female speaker),verb agrees with speaker gender,
+G023,GRAMMAR,ਪਾਣੀ ਠੰਢਾ ਹੈ।,paaṇii ṭhanḍàa hai.,The water is cold.,masc + low tone,
+G024,GRAMMAR,ਚਾਹ ਗਰਮ ਹੈ।,cáa garam hai.,The tea is hot.,invariable adjective,
+G025,GRAMMAR,ਤੂੰ ਕੀ ਕਰਦਾ ਹੈਂ?,tũu kii kardaa haĩ?,What do you do?,informal 2sg,only for close friends and children
+G026,GRAMMAR,ਤੁਸੀਂ ਕੀ ਕਰਦੇ ਹੋ?,tusĩi kii karde ho?,What do you do?,formal 2pl,default for strangers and elders
+G027,GRAMMAR,ਤੂੰ ਆ ਜਾ।,tũu aa jaa.,Come.,informal imperative,
+G028,GRAMMAR,ਤੁਸੀਂ ਆ ਜਾਓ।,tusĩi aa jaao.,Please come.,formal imperative,
+G029,GRAMMAR,ਬੈਠ ਜਾ।,baiṭh jaa.,Sit.,informal,
+G030,GRAMMAR,ਬੈਠ ਜਾਓ ਜੀ।,baiṭh jaao jii.,Please sit.,formal + jii,jii is the politeness particle
+G031,GRAMMAR,ਤੁਹਾਡਾ ਨਾਂ ਕੀ ਹੈ?,tuàaḍaa naã kii hai?,What is your name?,formal possessive,
+G032,GRAMMAR,ਤੇਰਾ ਨਾਂ ਕੀ ਹੈ?,teraa naã kii hai?,What is your name?,informal possessive,
+G033,GRAMMAR,ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ।,mainũu paaṇii caaíidaa hai.,I need water.,dative nuu,
+G034,GRAMMAR,ਉਸਨੂੰ ਦੱਸ।,usnũu dass.,Tell him/her.,dative nuu,
+G035,GRAMMAR,ਮੇਰੇ ਭਰਾ ਦਾ ਘਰ,mere pràa daa kàr,my brother's house,genitive daa,
+G036,GRAMMAR,ਕੁੜੀ ਦੀ ਕਿਤਾਬ,kuṛii dii kitaab,the girl's book,genitive dii,
+G037,GRAMMAR,ਮੁੰਡੇ ਦੇ ਕੱਪੜੇ,muṇḍe de kappṛe,the boy's clothes,genitive de,
+G038,GRAMMAR,ਮੈਂ ਘਰ ਤੋਂ ਆਇਆ।,maĩ kàr tõ aaiaa.,I came from home.,ablative tõ,
+G039,GRAMMAR,ਪਾਣੀ ਗਲਾਸ ਵਿੱਚ ਹੈ।,paaṇii galaas vicc hai.,The water is in the glass.,locative vicc,
+G040,GRAMMAR,ਮੇਰੇ ਨਾਲ ਆ।,mere naal aa.,Come with me.,comitative naal,
+G041,GRAMMAR,ਮੇਜ਼ ਉੱਤੇ ਰੋਟੀ ਹੈ।,mez utte roṭii hai.,There is roti on the table.,locative utte,
+G042,GRAMMAR,ਘਰ ਦੇ ਕੋਲ,kàr de kol,near the house,compound postposition,
+G043,GRAMMAR,ਮੇਰੇ ਲਈ,mere laii,for me,benefactive laii,
+G044,GRAMMAR,ਬਜ਼ਾਰ ਨੂੰ ਜਾ ਰਿਹਾ ਹਾਂ।,bazaar nũu jaa riáa haã.,I'm going to the market.,allative nuu,
+G045,GRAMMAR,ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਤੱਕ,piṇḍ tõ šáir takk,from the village to the city,tõ ... takk,
+G046,GRAMMAR,ਤੇਰੇ ਬਿਨਾਂ,tere binaã,without you,binaã,
+G047,GRAMMAR,ਭੈਣ ਦੇ ਵਿਆਹ ਤੇ,pàiṇ de viáa te,at my sister's wedding,locative te,
+G048,GRAMMAR,ਇਹ ਮੇਰੇ ਵਾਸਤੇ ਹੈ।,ih mere vaaste hai.,This is for me.,vaaste,
+G049,GRAMMAR,ਕੁਰਸੀ ਦੇ ਹੇਠਾਂ,kursii de heṭhaã,under the chair,compound postposition,
+G050,GRAMMAR,ਦੋ ਦਿਨਾਂ ਬਾਅਦ,do dinaã baad,after two days,temporal baad,
+G051,GRAMMAR,ਮਾਂ ਨੂੰ ਪੁੱਛ।,maã nũu pucch.,Ask mother.,dative nuu,
+G052,GRAMMAR,ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ,saaḍe piṇḍ vicc,in our village,oblique + vicc,
+G053,GRAMMAR,ਮੈਂ ਰੋਟੀ ਖਾਂਦਾ ਹਾਂ।,maĩ roṭii khaãdaa haã.,I eat roti.,SOV habitual,
+G054,GRAMMAR,ਉਹ ਪਾਣੀ ਪੀਂਦਾ ਹੈ।,o paaṇii pĩidaa hai.,He drinks water.,SOV habitual,
+G055,GRAMMAR,ਕੁੜੀ ਕਿਤਾਬ ਪੜ੍ਹਦੀ ਹੈ।,kuṛii kitaab páṛdii hai.,The girl reads a book.,SOV fem,
+G056,GRAMMAR,ਅਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹਾਂ।,asĩi panjaabii bolde haã.,We speak Punjabi.,SOV 1pl,
+G057,GRAMMAR,ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ।,maĩ tainũu piaar kardaa haã.,I love you.,SOV + dative,
+G058,GRAMMAR,ਮੇਰੀ ਮਾਂ ਖਾਣਾ ਬਣਾਉਂਦੀ ਹੈ।,merii maã khaaṇaa baṇaũdii hai.,My mother cooks food.,SOV fem,
+G059,GRAMMAR,ਉਹ ਰੋਜ਼ ਕੰਮ ਕਰਦਾ ਹੈ।,o roz kamm kardaa hai.,He works every day.,habitual,
+G060,GRAMMAR,ਮੈਂ ਚਾਹ ਨਹੀਂ ਪੀਂਦਾ।,maĩ cáa naíĩ pĩidaa.,I don't drink tea.,negated habitual,
+G061,GRAMMAR,ਬੱਚੇ ਬਾਹਰ ਖੇਡਦੇ ਹਨ।,bacce baar khedde han.,The children play outside.,3pl habitual,
+G062,GRAMMAR,ਮੈਂ ਪਕੌੜੇ ਬਹੁਤ ਖਾਂਦਾ ਹਾਂ।,maĩ pakauṛe bóut khaãdaa haã.,I eat a lot of pakoras.,SOV,
+G063,GRAMMAR,ਕੀ ਹਾਲ ਹੈ?,kii haal hai?,How are you?,question kii,
+G064,GRAMMAR,ਤੁਸੀਂ ਕਿੱਥੇ ਰਹਿੰਦੇ ਹੋ?,tusĩi kitthe raínde ho?,Where do you live?,question kitthe,
+G065,GRAMMAR,ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?,ih kinne daa hai?,How much is this?,question kinne,
+G066,GRAMMAR,ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ?,tusĩi kadõ aaoge?,When will you come?,question kadõ,
+G067,GRAMMAR,ਤੂੰ ਕਿਉਂ ਨਹੀਂ ਆਇਆ?,tũu kiũ naíĩ aaiaa?,Why didn't you come?,question kiũ,
+G068,GRAMMAR,ਕਿਹੜਾ ਚਾਹੀਦਾ ਹੈ?,kiáṛaa caaíidaa hai?,Which one do you want?,question kihṛaa,
+G069,GRAMMAR,ਕੌਣ ਆਇਆ ਹੈ?,kauṇ aaiaa hai?,Who has come?,question kauṇ,
+G070,GRAMMAR,ਕੀ ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ?,kii tusĩi panjaabii bolde ho?,Do you speak Punjabi?,yes/no question,kii fronts a yes/no question
+G071,GRAMMAR,ਕਿਵੇਂ?,kivẽ?,How?,question kivẽ,
+G072,GRAMMAR,ਕਿੰਨਾ ਸਮਾਂ?,kinnaa samaã?,How much time?,question kinnaa,
+G073,GRAMMAR,ਕੀ ਗੱਲ ਹੈ?,kii gall hai?,What's the matter?,idiomatic question,
+G074,GRAMMAR,ਹੋਰ ਕੀ?,hor kii?,What else?,conversational filler,
+G075,GRAMMAR,ਮੈਂ ਜਾ ਰਿਹਾ ਹਾਂ।,maĩ jaa riáa haã.,I am going. (m),progressive masc,
+G076,GRAMMAR,ਮੈਂ ਜਾ ਰਹੀ ਹਾਂ।,maĩ jaa raíi haã.,I am going. (f),progressive fem,
+G077,GRAMMAR,ਉਹ ਖਾ ਰਿਹਾ ਹੈ।,o khaa riáa hai.,He is eating.,progressive 3sg,
+G078,GRAMMAR,ਅਸੀਂ ਗੱਲ ਕਰ ਰਹੇ ਹਾਂ।,asĩi gall kar raé haã.,We are talking.,progressive 1pl,
+G079,GRAMMAR,ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।,mĩ́i pai riáa hai.,It is raining.,progressive impersonal,
+G080,GRAMMAR,ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?,tusĩi kii kar raé ho?,What are you doing?,progressive question,
+G081,GRAMMAR,ਮੈਂ ਸੋਚ ਰਿਹਾ ਸੀ।,maĩ soc riáa sii.,I was thinking.,past progressive,
+G082,GRAMMAR,ਉਹ ਸੌਂ ਰਹੀ ਹੈ।,o sauĩ raíi hai.,She is sleeping.,progressive fem,
+G083,GRAMMAR,ਬੱਚੇ ਪੜ੍ਹ ਰਹੇ ਹਨ।,bacce páṛ raé han.,The children are studying.,progressive 3pl,
+G084,GRAMMAR,ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ।,maĩ sikkh riáa haã.,I am learning.,progressive,
+G085,GRAMMAR,ਮੁੰਡੇ ਨੇ ਰੋਟੀ ਖਾਧੀ।,muṇḍe ne roṭii khaatìi.,The boy ate roti.,ergative ne,verb agrees with ROTI not the boy
+G086,GRAMMAR,ਕੁੜੀ ਨੇ ਕਿਤਾਬ ਪੜ੍ਹੀ।,kuṛii ne kitaab páṛii.,The girl read the book.,ergative ne,
+G087,GRAMMAR,ਮੈਂ ਘਰ ਗਿਆ।,maĩ kàr giaa.,I went home.,intransitive - no ne,
+G088,GRAMMAR,ਉਹ ਕੱਲ੍ਹ ਆਇਆ।,o kál aaiaa.,He came yesterday.,intransitive perfective,
+G089,GRAMMAR,ਅਸੀਂ ਫ਼ਿਲਮ ਦੇਖੀ।,asĩi film dekhii.,We watched a film.,perfective fem object,
+G090,GRAMMAR,ਮੈਂ ਚਾਹ ਪੀਤੀ।,maĩ cáa piitii.,I drank tea.,perfective fem object,
+G091,GRAMMAR,ਉਸਨੇ ਮੈਨੂੰ ਦੱਸਿਆ।,usne mainũu dassiaa.,He/she told me.,ergative usne,
+G092,GRAMMAR,ਮੈਂ ਨਹੀਂ ਸੁਣਿਆ।,maĩ naíĩ suṇiaa.,I didn't hear.,negated perfective,
+G093,GRAMMAR,ਤੁਸੀਂ ਕੀ ਕਿਹਾ?,tusĩi kii kiáa?,What did you say?,perfective question,
+G094,GRAMMAR,ਮੈਂ ਭੁੱਲ ਗਿਆ।,maĩ pùll giaa.,I forgot.,compound perfective,
+G095,GRAMMAR,ਉਹ ਚਲਾ ਗਿਆ।,o calaa giaa.,He left.,compound perfective,
+G096,GRAMMAR,ਮੈਂ ਸਮਝ ਗਿਆ।,maĩ samaj giaa.,I understood.,compound perfective,
+G097,GRAMMAR,ਮੈਂ ਕੱਲ੍ਹ ਆਵਾਂਗਾ।,maĩ kál aavaãgaa.,I will come tomorrow.,future 1sg masc,
+G098,GRAMMAR,ਅਸੀਂ ਜਾਵਾਂਗੇ।,asĩi jaavaãge.,We will go.,future 1pl,
+G099,GRAMMAR,ਤੁਸੀਂ ਕੀ ਖਾਓਗੇ?,tusĩi kii khaaoge?,What will you eat?,future 2pl,
+G100,GRAMMAR,ਉਹ ਨਹੀਂ ਆਵੇਗਾ।,o naíĩ aavegaa.,He will not come.,negated future,
+G101,GRAMMAR,ਮੈਂ ਤੈਨੂੰ ਦੱਸਾਂਗਾ।,maĩ tainũu dassaãgaa.,I will tell you.,future + dative,
+G102,GRAMMAR,ਮੈਂ ਸਿੱਖਾਂਗਾ।,maĩ sikkhaãgaa.,I will learn.,future,
+G103,GRAMMAR,ਕੀ ਤੁਸੀਂ ਆਓਗੇ?,kii tusĩi aaoge?,Will you come?,future yes/no,
+G104,GRAMMAR,ਮੈਂ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗਾ।,maĩ košiš karaãgaa.,I will try.,future,
+G105,GRAMMAR,ਖਾ ਲੈ।,khaa lai.,Eat it up.,compound verb lai,lai = for your own benefit
+G106,GRAMMAR,ਦੱਸ ਦਿੱਤਾ।,dass dittaa.,Told (completely).,compound verb dittaa,dittaa = for someone else
+G107,GRAMMAR,ਬੈਠ ਗਿਆ।,baiṭh giaa.,Sat down.,compound verb giaa,
+G108,GRAMMAR,ਸੌਂ ਗਿਆ।,sauĩ giaa.,Fell asleep.,compound verb giaa,
+G109,GRAMMAR,ਲੈ ਆ।,lai aa.,Bring it.,compound verb,
+G110,GRAMMAR,ਕਰ ਦੇ।,kar de.,Do it (for me).,compound verb de,
+G111,GRAMMAR,ਪੀ ਲੈ।,pii lai.,Drink it up.,compound verb lai,
+G112,GRAMMAR,ਸੁਣ ਲਿਆ।,suṇ liaa.,Heard it.,compound verb liaa,
+G113,GRAMMAR,ਚੁੱਕ ਲੈ।,cukk lai.,Pick it up.,compound verb lai,
+G114,GRAMMAR,ਲੱਭ ਲਿਆ।,lápp liaa.,Found it.,compound verb + low tone,
+G115,GRAMMAR,ਮੈਂ ਨਹੀਂ ਜਾਣਦਾ।,maĩ naíĩ jaaṇdaa.,I don't know.,negation nahĩ,
+G116,GRAMMAR,ਨਾ ਜਾ।,naa jaa.,Don't go.,prohibitive naa,naa not nahĩ for commands
+G117,GRAMMAR,ਕੋਈ ਗੱਲ ਨਹੀਂ।,koii gall naíĩ.,No problem.,idiomatic negation,
+G118,GRAMMAR,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।,mainũu naíĩ pataa.,I don't know.,dative negation,more common than G115
+G119,GRAMMAR,ਕੁਝ ਨਹੀਂ।,kujh naíĩ.,Nothing.,negation,
+G120,GRAMMAR,ਅਜੇ ਨਹੀਂ।,aje naíĩ.,Not yet.,negation,
+D001,DAILY,ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ,sat srii akaal,Hello,greeting,standard Sikh greeting
+D002,DAILY,ਕੀ ਹਾਲ ਚਾਲ ਹੈ?,kii haal caal hai?,How's it going?,greeting,
+D003,DAILY,ਸਭ ਵਧੀਆ।,sáp vatìiaa.,All good.,greeting reply,
+D004,DAILY,ਧੰਨਵਾਦ,dhannvaad,Thank you,politeness,
+D005,DAILY,ਮਿਹਰਬਾਨੀ,miarbaanii,Much obliged,politeness,warmer than D004
+D006,DAILY,ਮਾਫ਼ ਕਰਨਾ,maaf karnaa,Sorry,politeness,
+D007,DAILY,ਜੀ ਆਇਆਂ ਨੂੰ,jii aaiaã nũu,Welcome,greeting,
+D008,DAILY,ਫਿਰ ਮਿਲਾਂਗੇ,phir milaãge,See you again,farewell,
+D009,DAILY,ਰੱਬ ਰਾਖਾ,rabb raakhaa,Goodbye,farewell,literally God protect you
+D010,DAILY,ਤੁਹਾਡਾ ਕੀ ਨਾਂ ਹੈ?,tuàaḍaa kii naã hai?,What's your name?,introduction,
+D011,DAILY,ਮੈਨੂੰ ਭੁੱਖ ਲੱਗੀ ਹੈ।,mainũu pùkkh laggii hai.,I'm hungry.,food,
+D012,DAILY,ਮੈਨੂੰ ਪਿਆਸ ਲੱਗੀ ਹੈ।,mainũu piaas laggii hai.,I'm thirsty.,food,
+D013,DAILY,ਰੋਟੀ ਖਾ ਲਓ।,roṭii khaa lao.,Please eat.,food,you will hear this constantly
+D014,DAILY,ਹੋਰ ਲਓ।,hor lao.,Have some more.,food,resistance is futile
+D015,DAILY,ਬਹੁਤ ਸੁਆਦ ਹੈ।,bóut suaad hai.,It's delicious.,food,
+D016,DAILY,ਬਸ ਬਹੁਤ ਹੋ ਗਿਆ।,bas bóut ho giaa.,Enough that's plenty.,food,
+D017,DAILY,ਚਾਹ ਪੀਓਗੇ?,cáa piioge?,Will you have tea?,food,
+D018,DAILY,ਮੈਨੂੰ ਪਕੌੜੇ ਚਾਹੀਦੇ ਨੇ।,mainũu pakauṛe caaíide ne.,I want pakoras.,food,
+D019,DAILY,ਮਸਾਲਾ ਤੇਜ਼ ਹੈ।,masaalaa tez hai.,It's spicy.,food,
+D020,DAILY,ਪਾਣੀ ਦਿਓ ਜੀ।,paaṇii dio jii.,Water please.,food,
+D021,DAILY,ਮੇਰੀ ਮਾਂ,merii maã,my mother,family,
+D022,DAILY,ਮੇਰਾ ਪਿਓ,meraa pio,my father,family,
+D023,DAILY,ਮੇਰਾ ਪਰਿਵਾਰ,meraa parivaar,my family,family,
+D024,DAILY,ਦਾਦੀ ਜੀ,daadii jii,grandmother,family,
+D025,DAILY,ਮੇਰੀ ਸੱਸ,merii sass,my mother-in-law,family,high stakes vocabulary
+D026,DAILY,ਬੱਚੇ ਕਿੱਥੇ ਨੇ?,bacce kitthe ne?,Where are the children?,family,
+D027,DAILY,ਇੱਧਰ ਆ।,iddhar aa.,Come here.,directions,
+D028,DAILY,ਉੱਧਰ ਜਾ।,uddhar jaa.,Go there.,directions,
+D029,DAILY,ਸਿੱਧਾ ਜਾਓ।,siddáa jaao.,Go straight.,directions,
+D030,DAILY,ਖੱਬੇ ਪਾਸੇ,khabbe paase,on the left,directions,
+D031,DAILY,ਸੱਜੇ ਪਾਸੇ,sajje paase,on the right,directions,
+D032,DAILY,ਕਿੰਨੀ ਦੂਰ ਹੈ?,kinnii duur hai?,How far is it?,directions,
+D033,DAILY,ਨੇੜੇ ਹੀ ਹੈ।,neṛe híi hai.,It's nearby.,directions,
+D034,DAILY,ਕਿੰਨੇ ਪੈਸੇ?,kinne paise?,How much money?,shopping,
+D035,DAILY,ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।,bóut maíĩgaa hai.,It's very expensive.,shopping,
+D036,DAILY,ਸਸਤਾ ਕਰੋ।,sastaa karo.,Make it cheaper.,shopping,
+D037,DAILY,ਮੈਨੂੰ ਇਹ ਚਾਹੀਦਾ ਹੈ।,mainũu ih caaíidaa hai.,I want this.,shopping,
+D038,DAILY,ਕੋਈ ਹੋਰ ਹੈ?,koii hor hai?,Is there another?,shopping,
+D039,DAILY,ਠੀਕ ਹੈ ਜੀ।,ṭhiik hai jii.,Okay.,agreement,
+D040,DAILY,ਹੌਲੀ ਬੋਲੋ।,haulii bolo.,Speak slowly.,learner survival,
+D041,DAILY,ਫਿਰ ਕਹੋ।,phir kaho.,Say it again.,learner survival,
+D042,DAILY,ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।,mainũu samaj naíĩ aaii.,I didn't understand.,learner survival,
+D043,DAILY,ਥੋੜ੍ਹਾ ਥੋੜ੍ਹਾ।,thóṛaa thóṛaa.,A little bit.,learner survival,answer to do you speak Punjabi
+D044,DAILY,ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ।,maĩ sikkh riáa haã.,I'm learning.,learner survival,
+D045,DAILY,ਅੱਜ ਮੌਸਮ ਚੰਗਾ ਹੈ।,ajj mausam cangaa hai.,The weather is nice today.,small talk,
+D046,DAILY,ਬਹੁਤ ਗਰਮੀ ਹੈ।,bóut garmii hai.,It's very hot.,small talk,
+D047,DAILY,ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।,mĩ́i pai riáa hai.,It's raining.,small talk,
+D048,DAILY,ਕੀ ਵੇਲਾ ਹੋਇਆ?,kii velaa hoiaa?,What time is it?,small talk,
+D049,DAILY,ਮੈਂ ਥੱਕ ਗਿਆ।,maĩ thakk giaa.,I'm tired.,small talk,
+D050,DAILY,ਸ਼ਾਬਾਸ਼!,šaabaaš!,Well done!,encouragement,
+P001,PROSODY,ਮੈਂ ਹਰ ਰੋਜ਼ ਸਵੇਰੇ ਉੱਠ ਕੇ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।,maĩ har roz savere uṭṭh ke cáa pĩidaa haã.,Every day I get up in the morning and drink tea.,rhythm + conjunctive ke,
+P002,PROSODY,ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ ਇੱਕ ਬਹੁਤ ਪੁਰਾਣਾ ਘਰ ਹੈ।,saaḍe piṇḍ vicc ikk bóut puraaṇaa kàr hai.,In our village there is a very old house.,rhythm + two tones,
+P003,PROSODY,ਮੇਰੀ ਭੈਣ ਦਾ ਵਿਆਹ ਅਗਲੇ ਮਹੀਨੇ ਹੋਣਾ ਹੈ।,merii pàiṇ daa viáa agle maíine hoṇaa hai.,My sister's wedding is next month.,rhythm + three tones,
+P004,PROSODY,ਜਦੋਂ ਮੈਂ ਛੋਟਾ ਸੀ ਮੈਂ ਆਪਣੀ ਦਾਦੀ ਨਾਲ ਰਹਿੰਦਾ ਸੀ।,jadõ maĩ chhoṭaa sii maĩ aapṇii daadii naal raíndaa sii.,When I was small I lived with my grandmother.,subordinate clause,
+P005,PROSODY,ਮੈਨੂੰ ਪੰਜਾਬੀ ਬੋਲਣੀ ਔਖੀ ਲੱਗਦੀ ਹੈ ਪਰ ਮੈਂ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹਾਂ।,mainũu panjaabii bolṇii aukhii laggdii hai par maĩ košiš kardaa haã.,I find speaking Punjabi hard but I try.,contrast with par,
+P006,PROSODY,ਅੱਜ ਬਹੁਤ ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ ਇਸ ਲਈ ਅਸੀਂ ਬਾਹਰ ਨਹੀਂ ਜਾ ਸਕਦੇ।,ajj bóut mĩ́i pai riáa hai is laii asĩi baar naíĩ jaa sakde.,It's raining a lot today so we can't go outside.,causal clause,
+P007,PROSODY,ਮੇਰੀ ਮਾਂ ਹਰ ਐਤਵਾਰ ਨੂੰ ਪਕੌੜੇ ਬਣਾਉਂਦੀ ਹੈ।,merii maã har aitvaar nũu pakauṛe baṇaũdii hai.,My mother makes pakoras every Sunday.,habitual + time,
+P008,PROSODY,ਤੁਸੀਂ ਥੋੜ੍ਹਾ ਹੌਲੀ ਬੋਲੋ ਤਾਂ ਮੈਨੂੰ ਸਮਝ ਆ ਜਾਵੇਗੀ।,tusĩi thóṛaa haulii bolo taã mainũu samaj aa jaavegii.,Speak a bit slowly and I'll understand.,conditional taã,
+P009,PROSODY,ਮੈਂ ਕੱਲ੍ਹ ਬਜ਼ਾਰ ਗਿਆ ਸੀ ਪਰ ਦੁਕਾਨ ਬੰਦ ਸੀ।,maĩ kál bazaar giaa sii par dukaan band sii.,I went to the market yesterday but the shop was closed.,past + contrast,
+P010,PROSODY,ਸਾਡੇ ਘਰ ਵਿੱਚ ਸਾਰੇ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹਨ।,saaḍe kàr vicc saare panjaabii bolde han.,In our house everyone speaks Punjabi.,rhythm,
+P011,PROSODY,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ ਕਿ ਉਹ ਕਦੋਂ ਆਵੇਗਾ।,mainũu naíĩ pataa ki o kadõ aavegaa.,I don't know when he will come.,complement clause ki,
+P012,PROSODY,ਜੇ ਤੁਸੀਂ ਚਾਹੋ ਤਾਂ ਅਸੀਂ ਇਕੱਠੇ ਜਾ ਸਕਦੇ ਹਾਂ।,je tusĩi caaho taã asĩi ikaṭṭhe jaa sakde haã.,If you want we can go together.,conditional je-taã,
+P013,PROSODY,ਉਸਨੇ ਮੈਨੂੰ ਦੱਸਿਆ ਕਿ ਉਹ ਕੱਲ੍ਹ ਪਿੰਡ ਜਾ ਰਿਹਾ ਹੈ।,usne mainũu dassiaa ki o kál piṇḍ jaa riáa hai.,He told me that he's going to the village tomorrow.,reported speech,
+P014,PROSODY,ਮੇਰੇ ਭਰਾ ਨੇ ਨਵਾਂ ਘਰ ਖਰੀਦਿਆ ਹੈ।,mere pràa ne navaã kàr khariidiaa hai.,My brother has bought a new house.,ergative + perfect,
+P015,PROSODY,ਪੰਜਾਬੀ ਵਿੱਚ ਸੁਰ ਬਹੁਤ ਜ਼ਰੂਰੀ ਹੈ।,panjaabii vicc sur bóut zaruurii hai.,Tone is very important in Punjabi.,meta,
+P016,PROSODY,ਮੈਂ ਰੋਜ਼ ਅੱਧਾ ਘੰਟਾ ਪੰਜਾਬੀ ਸਿੱਖਦਾ ਹਾਂ।,maĩ roz addáa kàṇṭaa panjaabii sikkhdaa haã.,I study Punjabi half an hour daily.,high + low tone adjacent,hardest line in the set
+P017,PROSODY,ਖਾਣਾ ਖਾਣ ਤੋਂ ਬਾਅਦ ਅਸੀਂ ਸੈਰ ਕਰਨ ਜਾਂਦੇ ਹਾਂ।,khaaṇaa khaaṇ tõ baad asĩi sair karan jaãde haã.,After eating we go for a walk.,temporal clause,
+P018,PROSODY,ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਅੱਜ ਮੌਸਮ ਖਰਾਬ ਹੋਵੇਗਾ।,mainũu laggdaa hai ki ajj mausam kharaab hovegaa.,I think the weather will be bad today.,opinion frame,
+P019,PROSODY,ਸਾਰਾ ਪਰਿਵਾਰ ਵਿਆਹ ਤੇ ਇਕੱਠਾ ਹੋਇਆ ਸੀ।,saaraa parivaar viáa te ikaṭṭhaa hoiaa sii.,The whole family gathered at the wedding.,past perfect,
+P020,PROSODY,ਤੁਹਾਡੇ ਬਿਨਾਂ ਇਹ ਕੰਮ ਨਹੀਂ ਹੋ ਸਕਦਾ।,tuàaḍe binaã ih kamm naíĩ ho sakdaa.,Without you this work can't be done.,ability negated,
+P021,PROSODY,ਬੱਚੇ ਸਕੂਲ ਤੋਂ ਆ ਕੇ ਖੇਡਣ ਲੱਗ ਪਏ।,bacce sakuul tõ aa ke khedaṇ lagg pae.,The children came from school and started playing.,inceptive lagg painaa,
+P022,PROSODY,ਮੈਂ ਉਸਨੂੰ ਬਹੁਤ ਸਮੇਂ ਤੋਂ ਨਹੀਂ ਮਿਲਿਆ।,maĩ usnũu bóut samẽ tõ naíĩ miliaa.,I haven't met him for a long time.,duration,
+P023,PROSODY,ਗਰਮੀਆਂ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਗਰਮੀ ਹੁੰਦੀ ਹੈ।,garmiaã vicc panjaab vicc bóut garmii hundii hai.,In summer it gets very hot in Punjab.,generic habitual,
+P024,PROSODY,ਮੇਰੀ ਦਾਦੀ ਬਹੁਤ ਵਧੀਆ ਕਹਾਣੀਆਂ ਸੁਣਾਉਂਦੀ ਸੀ।,merii daadii bóut vatìiaa kaáaṇiaã suṇaũdii sii.,My grandmother used to tell very good stories.,past habitual,
+P025,PROSODY,ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਦੱਸ ਸਕਦੇ ਹੋ ਕਿ ਸਟੇਸ਼ਨ ਕਿੱਧਰ ਹੈ?,kii tusĩi mainũu dass sakde ho ki sṭešan kiddhar hai?,Can you tell me where the station is?,polite request,
+P026,PROSODY,ਮੈਂ ਪਹਿਲੀ ਵਾਰ ਪੰਜਾਬ ਆਇਆ ਹਾਂ।,maĩ paílii vaar panjaab aaiaa haã.,This is my first time coming to Punjab.,perfect,
+P027,PROSODY,ਸਾਨੂੰ ਸਵੇਰੇ ਜਲਦੀ ਨਿਕਲਣਾ ਪਵੇਗਾ।,saanũu savere jaldii nikalṇaa pavegaa.,We'll have to leave early in the morning.,obligation painaa,
+P028,PROSODY,ਉਹ ਕੰਮ ਕਰਦੇ ਕਰਦੇ ਥੱਕ ਗਿਆ।,o kamm karde karde thakk giaa.,He got tired from working and working.,reduplication,
+P029,PROSODY,ਮੈਨੂੰ ਪੰਜਾਬੀ ਸੱਭਿਆਚਾਰ ਬਹੁਤ ਪਸੰਦ ਹੈ।,mainũu panjaabii sabbhiaacaar bóut pasand hai.,I like Punjabi culture very much.,dative subject,
+P030,PROSODY,ਜਿਹੜਾ ਬੰਦਾ ਕੱਲ੍ਹ ਆਇਆ ਸੀ ਉਹ ਮੇਰਾ ਦੋਸਤ ਹੈ।,jiṛaa bandaa kál aaiaa sii o meraa dost hai.,The man who came yesterday is my friend.,relative clause jihṛaa-o,

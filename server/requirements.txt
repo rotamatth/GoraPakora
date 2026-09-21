@@ -1,0 +1,25 @@
+# Deliberately no PyTorch. Everything here is C/C++ backed and fits 8GB.
+# Versions verified against Python 3.13.2 on Apple M1.
+
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-multipart>=0.0.20
+pydantic>=2.10
+python-dotenv>=1.0
+
+# audio analysis
+praat-parselmouth>=0.4.7   # Praat f0 — the tone engine
+librosa>=1.0                # onsets, spectral features, DTW
+numpy>=2.0
+scipy>=1.14
+soundfile>=0.12
+
+# ASR — CTranslate2 backend, no torch
+faster-whisper>=1.1
+
+# tutor
+google-genai>=0.8
+httpx>=0.28
+
+# dev
+pytest>=8.0
